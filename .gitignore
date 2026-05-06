@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.code_review.db
+backend/models/*.pkl
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
